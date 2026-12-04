@@ -56,15 +56,7 @@ def start(message):
         "Welcome! Please select an option.",
         reply_markup=main_menu()
     )
-
- def send_welcome(message):
-
-#     url = "https://www.mudali.page"
-#     bot.reply_to(message, f"Hi, how are you doing?\nThis is Nilum's contact bot in Telegram and feel free to ask anything!\nMore details here:{url}")
-
-# @bot.message_handler(func=lambda msg: True)
-# def echo_all(message):
-#     bot.reply_to(message, message.text)
+    
 @bot.callback_query_handler(func=lambda call: True)
 def handle_button(call):
     url = "https://www.mudali.page"
